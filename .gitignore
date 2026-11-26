@@ -1,0 +1,15 @@
+# Dépendances
+node_modules/
+
+# Secrets (ne jamais committer le token GitHub)
+.env
+
+# Cache local des réponses GitHub
+data.json
+data.json.tmp
+
+# Divers
+.qodo/
+*.log
+.DS_Store
+Thumbs.db

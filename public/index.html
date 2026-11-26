@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitLinker - Trouvez des développeurs GitHub & LinkedIn</title>
+  <!-- Google Fonts: Outfit & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- FontAwesome pour les icônes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-decorations">
+    <div class="circle circle-1"></div>
+    <div class="circle circle-2"></div>
+  </div>
+
+  <div class="app-container">
+    <header class="app-header">
+      <div class="logo">
+        <i class="fa-brands fa-github logo-icon"></i>
+        <span class="logo-text">Git<span class="logo-highlight">Linker</span></span>
+      </div>
+      <p class="app-subtitle">Recherchez des développeurs GitHub et découvrez instantanément leurs profils LinkedIn.</p>
+    </header>
+
+    <main class="app-main">
+      <section class="search-section">
+        <form id="search-form" class="search-form">
+          <div class="input-group">
+            <i class="fa-solid fa-code input-icon"></i>
+            <input 
+              type="text" 
+              id="skill-input" 
+              placeholder="Compétence (ex: javascript, python, react...)" 
+              autocomplete="off"
+            >
+          </div>
+          <div class="input-group">
+            <i class="fa-solid fa-location-dot input-icon"></i>
+            <input 
+              type="text" 
+              id="location-input" 
+              placeholder="Localisation (ex: paris, lyon, remote...)" 
+              autocomplete="off"
+            >
+          </div>
+          <button type="submit" class="btn-search">
+            <span class="btn-text">Rechercher</span>
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </form>
+      </section>
+
+      <section class="results-section">
+        <div id="status-message" class="status-message info">
+          <i class="fa-solid fa-circle-info status-icon"></i>
+          <span>Entrez des critères pour lancer la recherche.</span>
+        </div>
+
+        <div id="loading-spinner" class="loading-spinner hidden">
+          <div class="spinner"></div>
+          <p>Recherche en cours...</p>
+        </div>
+
+        <div id="results-grid" class="results-grid hidden">
+          <!-- Les cartes de profils seront insérées ici dynamiquement -->
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>&copy; 2026 GitLinker. Alimenté par l'API GitHub.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
